@@ -85,7 +85,7 @@ exit
 
 ### Option 2 - Use "oc port-forwarding"
 
-### Run it in the background using the & sign.
+### Run it in the background using the & sign.  The pod was put in the backgroud, if it was run in the foreground, open a 2nd terminal to run curl.
 ```
 [mfau@mfau-thinkpadx1carbon5th ~]$ oc port-forward nginx-744677d8bf-7c57d 8080:8080 &
 [1] 22531
